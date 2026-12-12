@@ -51,7 +51,7 @@ Outside coding, I **lead IFET's student multimedia team** (since Sep 2023) and w
 ## 📈 By the Numbers
 
 <div align="center">
-<img src="./assets/stats.svg" width="100%" alt="131 Python projects, 8 public repositories, 11 AI/ML portfolio projects"/>
+<img src="./assets/stats.svg" width="100%" alt="131 Python projects, 9 public repositories, 11 AI/ML portfolio projects"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -72,7 +72,7 @@ Outside coding, I **lead IFET's student multimedia team** (since Sep 2023) and w
 
 ## 📂 Featured Repositories
 
-All **7** of my other repositories, up close:
+All **8** of my other repositories, up close:
 
 | Repository | What it is |
 |---|---|
@@ -82,6 +82,7 @@ All **7** of my other repositories, up close:
 | 🤖 **[Artificial_Intelligence](https://github.com/JDevender007/Artificial_Intelligence)** | **AI/ML engineering portfolio — 11 end-to-end projects** from classical ML to MLOps: credit-risk scoring, vision from scratch, PPE safety detection, Banking77 intent routing, load forecasting, two-tower recsys, open-book RAG QA, guarded tool agent, domain LoRA, RL inventory control, and a FastAPI + Docker + MLflow deployment. Honest numbers (mean ± std, 3+ seeds), CI per project. |
 | 📡 **[Real-Time-Anomaly-and-Cyber-Threat-Detection-for-IoT-Sensors-Using-Apache-Kafka-and-Apache-Spark](https://github.com/JDevender007/Real-Time-Anomaly-and-Cyber-Threat-Detection-for-IoT-Sensors-Using-Apache-Kafka-and-Apache-Spark)** | Final-year project: **real-time IoT anomaly & cyber-threat detection** — Kafka + Spark Structured Streaming fuse SWaT/WADI sensor anomalies (Isolation Forest, Autoencoder) with CICIoT2023 network threats (Random Forest, XGBoost) into one risk score. FastAPI, PostgreSQL, live dashboards, 10 Docker services, 138 tests. |
 | 💬 **[AskQL](https://github.com/JDevender007/AskQL)** | **Ask your database in plain English**: safe, read-only natural-language-to-SQL (and MongoDB) with a fully offline rule-based translator or Claude/OpenAI/Ollama, RBAC allow-lists, PII masking, timeouts and audit logging. CLI + HTTP API + Docker, SQLite/PostgreSQL/MySQL/MongoDB, **111 passing tests**. |
+| 📈 **[QuantEdge_AI](https://github.com/JDevender007/QuantEdge_AI)** | Research-driven **algorithmic trading platform for Indian equities (NSE/BSE, INR)**: leakage-free pipelines from 10y NIFTY-50 data → features (+India VIX) → labels → ML/deep/ensemble → walk-forward, cost-aware backtests → central risk engine → paper broker (Kite adapter, non-live). Phases 1–13 + improvement cycles complete, **163 tests passing** — and honestly reports **no validated edge yet**. |
 | 🍲 **[Omni_Food](https://github.com/JDevender007/Omni_Food)** | **Omnifood** — fully responsive (320–1344 px), accessible (**WCAG 2.1 AA, 0 axe-core violations**) and PWA-ready meal-subscription landing page in plain HTML, CSS & vanilla JavaScript. No build step, zero dependencies. Live on Netlify. |
 
 ### 🗂️ Inside the Python Repository
